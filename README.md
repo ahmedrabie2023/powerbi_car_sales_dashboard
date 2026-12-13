@@ -1,5 +1,7 @@
 # Car sales dashboard (Power BI)
 
+![Dashboard preview](preview.png)
+
 A two-page Power BI report for a used car dealer, plus a hidden tooltip page. It tracks year-to-date sales, average selling price and units sold, then lets the reader drill from the company level down to individual cars.
 
 **File:** `car_sales.pbix`
